@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Said Nabi
+# 👋 Hi, I'm Dr. Said Nabi
 
 🎓 University Teacher | Researcher | PhD in Computer Science  
 🔬 Research Interests: Cloud Computing, Distributed Systems, AI and Machine Learning  
@@ -10,7 +10,8 @@
 - 🎓 PhD in Computer Science, specializing in Cloud Task Scheduling.
 - 🔬 Research interests include Cloud Computing, Distributed Systems, Deep Learning, and AI.
 - 📚 Author of research publications in international journals.
-- 🤝 Interested in collaborative research and international academic partnerships.
+- 🤝 Interested in interdisciplinary research and academic collaboration
+<!--
 ## 🛠️ Technical Skills
 - **Programming:** Python, C++, Java, PHP, C#
 - **AI/ML:** PyTorch, Scikit-learn, TensorFlow
