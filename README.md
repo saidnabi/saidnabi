@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Said Nabi
 
-🎓 University Teacher | Researcher | PhD in Computer Science  
+##🎓 University Teacher | Researcher | PhD in Computer Science  
 🔬 Research Interests: Cloud Computing, Distributed Systems, AI and Machine Learning  
 🌍 Based in Pakistan | Open to International Research Collaborations
 ---
